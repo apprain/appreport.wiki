@@ -1,4 +1,5 @@
-``Unzip the files after download and follow below steps. 
+<pre>
+First unzip the files after download and follow below steps. 
 
 Method 1: 
     1.	First Login to admin panel 
@@ -36,3 +37,4 @@ Install Sample Report:
         f) Do Same for Sample Report 2
 
 Note: While you create new user in admin panel, you have to assign permission to view report by user.         
+</pre>
