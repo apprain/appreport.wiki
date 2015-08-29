@@ -1,4 +1,4 @@
-Unzip the files after download and follow below steps. 
+``Unzip the files after download and follow below steps. 
 
 Method 1: 
     1.	First Login to admin panel 
